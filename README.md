@@ -2,6 +2,8 @@
 
 An ESP32-based smart home hub made up of five independent IoT "gadgets." Each gadget is its own ESP32 sketch that reads a physical sensor or drives a physical actuator, is monitored/controlled remotely through the [Blynk](https://blynk.io/) app, and pushes real-time alerts through [Make.com](https://www.make.com/) webhooks.
 
+Full write-up on Instructables: [Smart Home Hub - IoT Project](https://www.instructables.com/Smart-Home-Hub-IoT-Project/)
+
 ## System Architecture
 
 ```
